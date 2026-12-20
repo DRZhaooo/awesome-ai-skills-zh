@@ -1,5 +1,7 @@
 # Awesome AI Skills 中文库
 
+**[在线体验](https://drzhaooo.github.io/awesome-ai-skills-zh/)** · [浏览全部技能](https://drzhaooo.github.io/awesome-ai-skills-zh/#all) · [下载离线版 ZIP](https://github.com/DRZhaooo/awesome-ai-skills-zh/archive/refs/heads/main.zip)
+
 按任务查找公开的 AI 技能。每条都配有中文用法、示例请求、使用条件和检查方法，第三方条目能直接找到作者的技能目录与固定版本。
 
 **1000 个第三方技能 · 46 个来源仓库 · 15 类任务 · 1 个原创练习技能**

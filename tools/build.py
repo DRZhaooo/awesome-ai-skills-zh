@@ -177,6 +177,8 @@ def readme(items):
     directory = "\n".join(table)
     return f"""# Awesome AI Skills 中文库
 
+**[在线体验](https://drzhaooo.github.io/awesome-ai-skills-zh/)** · [浏览全部技能](https://drzhaooo.github.io/awesome-ai-skills-zh/#all) · [下载离线版 ZIP](https://github.com/DRZhaooo/awesome-ai-skills-zh/archive/refs/heads/main.zip)
+
 按任务查找公开的 AI 技能。每条都配有中文用法、示例请求、使用条件和检查方法，第三方条目能直接找到作者的技能目录与固定版本。
 
 **{len(items)-local} 个第三方技能 · {len(repos)} 个来源仓库 · {len(groups)} 类任务 · {local} 个原创练习技能**
@@ -446,7 +448,7 @@ def top_guide(items, top):
             lines.append("随目录附带的脚本　" + "、".join("`"+p+"`" for p in row["scripts"]) + "。先阅读再决定是否运行。")
         cards += lines
     return "\n\n".join([
-        "# 日常实用 TOP 100", "[首页](../README.md) · [Mac 安装教程](INSTALL.md) · [完整技能库](CATALOG.md)",
+        "# 日常实用 TOP 100", "[在线体验](https://drzhaooo.github.io/awesome-ai-skills-zh/) · [首页](../README.md) · [Mac 安装教程](INSTALL.md) · [完整技能库](CATALOG.md)",
         "先看任务能不能用已有材料做、结果好不好核对、能不能低成本试一次。顺序按入门推荐排列，与下载量和 GitHub 星数无关。"
         "精选包含 99 个来自 10 个公开仓库的技能和 1 个本库原创练习。",
         "本库使用虚构材料独立编写中文参考输出，样片和互动工具由本库制作。已核对原文与目录，未逐项安装或测评原技能。"
