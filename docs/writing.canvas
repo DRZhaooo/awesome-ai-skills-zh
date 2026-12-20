@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    { "id": "8529e588b4ddcafe", "type": "text", "x": 0,   "y": 0, "width": 140, "height": 80, "text": "选题", "color": "5" },
+    { "id": "5aeee5651f649235", "type": "text", "x": 240, "y": 0, "width": 140, "height": 80, "text": "调研", "color": "5" },
+    { "id": "9503304e181fbb2c", "type": "text", "x": 480, "y": 0, "width": 140, "height": 80, "text": "初稿", "color": "5" },
+    { "id": "90a6436e559d247b", "type": "text", "x": 720, "y": 0, "width": 140, "height": 80, "text": "校对", "color": "2" },
+    { "id": "4d8db50b61a52c61", "type": "text", "x": 960, "y": 0, "width": 140, "height": 80, "text": "发布", "color": "4" }
+  ],
+  "edges": [
+    {
+      "id": "de2b4340528fe6c8",
+      "fromNode": "8529e588b4ddcafe", "fromSide": "right", "fromEnd": "none",
+      "toNode": "5aeee5651f649235", "toSide": "left", "toEnd": "arrow"
+    },
+    {
+      "id": "59117d39fa2cce8c",
+      "fromNode": "5aeee5651f649235", "fromSide": "right", "fromEnd": "none",
+      "toNode": "9503304e181fbb2c", "toSide": "left", "toEnd": "arrow"
+    },
+    {
+      "id": "0d898943dfb53be7",
+      "fromNode": "9503304e181fbb2c", "fromSide": "right", "fromEnd": "none",
+      "toNode": "90a6436e559d247b", "toSide": "left", "toEnd": "arrow"
+    },
+    {
+      "id": "5abdd37f6f7deebf",
+      "fromNode": "90a6436e559d247b", "fromSide": "right", "fromEnd": "none",
+      "toNode": "4d8db50b61a52c61", "toSide": "left", "toEnd": "arrow",
+      "label": "通过", "color": "4"
+    },
+    {
+      "id": "9c3fa7c05cfc44a6",
+      "fromNode": "90a6436e559d247b", "fromSide": "bottom", "fromEnd": "none",
+      "toNode": "9503304e181fbb2c", "toSide": "bottom", "toEnd": "arrow",
+      "label": "退回修改", "color": "2"
+    }
+  ]
+}

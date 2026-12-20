@@ -1,0 +1,355 @@
+{
+  "local": {
+    "name": "本库原创",
+    "about": "中文会议纪要练习，附虚构记录与核对结果。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "JimLiu/baoyu-skills": {
+    "name": "宝玉 JimLiu",
+    "about": "中文内容创作、公众号排版、小红书图文、播客和图片处理。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "anthropics/skills": {
+    "name": "Anthropic",
+    "about": "文档处理、视觉设计和开发工具。许可请看各技能目录。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "anthropics/knowledge-work-plugins": {
+    "name": "Anthropic",
+    "about": "按岗位组织的工作插件，覆盖产品、销售、数据分析和团队协作。",
+    "patterns": [
+      "NAME/skills/NAME"
+    ]
+  },
+  "openai/plugins": {
+    "name": "OpenAI",
+    "about": "Codex 插件集合。插件作者和条款各不相同，详见具体条目。",
+    "patterns": [
+      "plugins/NAME/skills/NAME"
+    ]
+  },
+  "obsidianmd/obsidian-skills": {
+    "name": "Obsidian",
+    "about": "笔记、知识画布、资料摘取和本地知识库管理。",
+    "patterns": [
+      "plugins/obsidian/skills/NAME"
+    ]
+  },
+  "remotion-dev/skills": {
+    "name": "Remotion",
+    "about": "视频合成、字幕、音轨、地图和导出。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "googleworkspace/cli": {
+    "name": "Google Workspace CLI 社区",
+    "about": "通过 gws 访问日历、邮件、文档和云盘。此社区项目无 Google 官方支持承诺。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "coreyhaines31/marketingskills": {
+    "name": "Corey Haines",
+    "about": "文案、产品发布、搜索优化和增长分析。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "duckdb/duckdb-skills": {
+    "name": "DuckDB",
+    "about": "用 DuckDB 读取和转换文件、查询表格及空间数据。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "huggingface/skills": {
+    "name": "Hugging Face",
+    "about": "查找论文、管理数据集、估算显存和搭建演示。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "obra/superpowers": {
+    "name": "Superpowers · obra",
+    "about": "拆解需求、规划实现、定位故障和核对代码。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "antfu/skills": {
+    "name": "Anthony Fu",
+    "about": "开源仓库维护和 Vue 生态开发指南。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "expo/skills": {
+    "name": "Expo",
+    "about": "用 Expo 开发、升级和构建移动应用。",
+    "patterns": [
+      "plugins/expo/skills/NAME"
+    ]
+  },
+  "supabase/agent-skills": {
+    "name": "Supabase",
+    "about": "数据库设计、查询效率和 Supabase 项目维护。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "vercel-labs/agent-skills": {
+    "name": "Vercel",
+    "about": "React、移动开发、界面与文案规范。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "vercel-labs/skills": {
+    "name": "Vercel",
+    "about": "通过技能目录寻找能解决特定任务的工具。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "WebJeffery/media-creator-skills": {
+    "name": "WebJeffery",
+    "about": "小红书、抖音、公众号的选题、写作与发布准备。",
+    "patterns": [
+      "skills/common/NAME",
+      "skills/douyin/01-planning/NAME",
+      "skills/douyin/02-creation/NAME",
+      "skills/douyin/03-optimization/NAME",
+      "skills/wechat/01-planning/NAME",
+      "skills/wechat/02-creation/NAME",
+      "skills/wechat/03-optimization/NAME",
+      "skills/xiaohongshu/02-creation/NAME",
+      "skills/xiaohongshu/03-optimization/NAME"
+    ]
+  },
+  "SpaceZephyr/creator-buddy": {
+    "name": "SpaceZephyr · Creator Buddy",
+    "about": "公众号、小红书、中文视频的创作和数据复盘。",
+    "patterns": [
+      "gzh-Skills/NAME",
+      "video-Skills/NAME",
+      "xhs-Skills/NAME"
+    ]
+  },
+  "vidmoat/skills": {
+    "name": "Vidmoat",
+    "about": "访谈、口播、播客和不同题材的剪辑方法。",
+    "patterns": [
+      "skills/core/NAME",
+      "skills/vidmoat/NAME"
+    ]
+  },
+  "iamaanahmad/agents-video-editing-skills": {
+    "name": "iamaanahmad",
+    "about": "从声音处理、录屏到剪辑与导出的工具指南。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "yavainehe/video-cut-skills": {
+    "name": "yavainehe",
+    "about": "中文口播中多次重录的选择和粗剪。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "zhangdah/Video-Editing-Skills": {
+    "name": "zhangdah",
+    "about": "录屏标注、人声处理和视频工作流。",
+    "patterns": [
+      ".cursor/skills/NAME"
+    ]
+  },
+  "towardsyoung/video-agent-skills": {
+    "name": "towardsyoung",
+    "about": "把小说、剧本转成镜头表和短剧制作清单。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "mardab96/ecommerce-claude-skills": {
+    "name": "mardab96",
+    "about": "给店主用的订单、退款、折扣、顾客与开店检查。",
+    "patterns": [
+      "NAME"
+    ]
+  },
+  "Pikka-Shopify/Pikka-shopify-skills": {
+    "name": "Pikka · Shopify",
+    "about": "Shopify 站内体验、批发需求、迁移与营销。",
+    "patterns": [
+      "NAME"
+    ]
+  },
+  "saibodafu/e-commerce-skill": {
+    "name": "saibodafu",
+    "about": "详情页、买家评价和选购笔记的内容设计。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "TechTerryDev/amazon-seller-skills": {
+    "name": "TechTerryDev",
+    "about": "库存行动、卖点核查和新品机会判断。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "zach22-1999/amazon-skills": {
+    "name": "Zach",
+    "about": "亚马逊买家需求、搜索词和转化分析。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "nianchu/amazon-data-analysis-skills": {
+    "name": "nianchu",
+    "about": "亚马逊关键词、市场进入、同类商品及评价调研。",
+    "patterns": [
+      "NAME"
+    ]
+  },
+  "xianyu110/ecommerce-image-skills": {
+    "name": "xianyu110",
+    "about": "白底、场景、尺寸和中文电商图组。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "nexscope-ai/Amazon-Skills": {
+    "name": "Nexscope · Amazon",
+    "about": "面向亚马逊店主的选品、商品页、仓配与经营方法。",
+    "patterns": [
+      "NAME"
+    ]
+  },
+  "nexscope-ai/eCommerce-Skills": {
+    "name": "Nexscope · 电商",
+    "about": "Etsy、Shopify、TikTok Shop 等平台的店铺运营。",
+    "patterns": [
+      "NAME",
+      "brand-protection/NAME",
+      "product-differentiation/NAME",
+      "profit-margin-calculator/NAME"
+    ]
+  },
+  "Tangwei227/DSH-MediaOps": {
+    "name": "Tangwei227 · DSH",
+    "about": "基于 Easel 的内容运营、音视频、图文和账号管理技能。",
+    "patterns": [
+      "skills/openclaw/NAME"
+    ]
+  },
+  "wubin1836/ai-ecommerce-expert-agent-skills": {
+    "name": "极睿科技 · IMIVA",
+    "about": "面向商家的商品图片、视频与活动素材制作。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "Ootto-AI/claude-content-skills": {
+    "name": "Ootto AI",
+    "about": "创作者的选题、社媒写作、合作和效果评估。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "fliqrlabs/instagram-creator-skills": {
+    "name": "Fliqr AI",
+    "about": "Instagram 创作者合作、栏目和粉丝互动。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "liuhua1202/story-skills-zh": {
+    "name": "liuhua1202",
+    "about": "中文故事章节、人物、伏笔与连贯性。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "zenstory-ai/drama-skills": {
+    "name": "ZenStory",
+    "about": "短剧从立项、素材规划到剪辑与验收。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "nan1010082085/aigc-suite-skills": {
+    "name": "nan1010082085",
+    "about": "漫剧人物、道具、场景设定及分镜与成片审查。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "looplj/reveric-skills": {
+    "name": "Reveric 收录",
+    "about": "剧作与镜头设计资料，原作者和署名请查到单项目录。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "xiongxianzhu/xskills": {
+    "name": "xiongxianzhu",
+    "about": "中文创作、短剧脚本、分镜和音乐结构。",
+    "patterns": [
+      "skills/NAME",
+      "skills/ai-drama/NAME",
+      "skills/ai-music/NAME"
+    ]
+  },
+  "YGtemple/video-skills-collection": {
+    "name": "YGtemple 收录",
+    "about": "剪映、即梦、短剧分镜、合成与交付。",
+    "patterns": [
+      "skills/NAME"
+    ]
+  },
+  "vargHQ/skills": {
+    "name": "Varg",
+    "about": "视频广告、动效、商品演示与多镜头剪辑。",
+    "patterns": [
+      "NAME"
+    ]
+  },
+  "coupler-io/skills": {
+    "name": "Coupler.io",
+    "about": "门店、广告、商城和网站表格分析。",
+    "patterns": [
+      "ecommerce/cin7/NAME",
+      "ecommerce/gorgias/NAME",
+      "ecommerce/klaviyo/NAME",
+      "ecommerce/shopify/NAME",
+      "marketing-and-ads/amazon-ads/NAME",
+      "marketing-and-ads/black-friday/NAME",
+      "marketing-and-ads/facebook-ads/NAME",
+      "marketing-and-ads/tiktok-ads/NAME",
+      "seo-and-geo/NAME"
+    ]
+  },
+  "claude-office-skills/skills": {
+    "name": "Claude Office Skills 社区",
+    "about": "日常文档、内容制作与资料整理。",
+    "patterns": [
+      "NAME"
+    ]
+  },
+  "SpaceZephyr/design-buddy": {
+    "name": "SpaceZephyr · Design Buddy",
+    "about": "文章配图、分享海报、演示和品牌设计。",
+    "patterns": [
+      "NAME"
+    ]
+  }
+}
