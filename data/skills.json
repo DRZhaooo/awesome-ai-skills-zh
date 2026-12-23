@@ -21022,5 +21022,26 @@
     "setup": "参照 DSH-MediaOps 仓库配置对应模块。先检查工具权限与处理范围，发稿、写入或调用付费服务前单独确认。",
     "cost": "使用 AI 助手可能消耗订阅额度或按量计费。外部数据、插件或生成服务可能另收费。",
     "textTrial": true
+  },
+  {
+    "id": "orkas-composition-design-review",
+    "name": "composition-design-review",
+    "title": "检查视频预览的文字与画面",
+    "category": "视频音频",
+    "path": "packages/skills/composition-design-review",
+    "summary": "按快照索引检查视频预览，放大查看首帧和有疑问的画面，集中列出遮挡、难读字幕与位置偏差。",
+    "prompt": "检查这段 15 秒产品演示的已保存快照。先逐张核对索引，再放大首帧与风险帧，列出时间点、看得到的问题和最小修正建议。保留文件路径，暂不修改素材。",
+    "needs": "本地 OrkasVideoStudio 合成工程、已保存的快照或草稿报告，以及查看图片的权限。只使用自己有权使用的素材。",
+    "caution": "把实际看见的问题和技术检查提示分开。没有打开的帧不能判断为通过。",
+    "license": "MIT",
+    "repo": "Orkas-AI/Orkas-VideoStudio",
+    "revision": "3bedf938fa23e3cbaa62791accc55853d61dbf7e",
+    "checked": "2026-12-23",
+    "source": "Orkas-AI · OrkasVideoStudio",
+    "author": "Orkas-AI",
+    "platform": "OrkasVideoStudio · Codex 或 Claude Code",
+    "setup": "按上游说明安装 VideoStudio CLI 和对应助手的技能包，生成快照后再启用本条审查流程。",
+    "cost": "已有快照的本地处理不要求购买视频平台套餐。助手和可选的媒体生成服务可能按使用量收费。",
+    "textTrial": false
   }
 ]

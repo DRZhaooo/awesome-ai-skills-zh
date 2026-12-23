@@ -60,7 +60,7 @@
 
 <a id="cat-video"></a>
 
-## [视频音频 · 212 项](CATALOG-video.md)
+## [视频音频 · 213 项](CATALOG-video.md)
 
 <a id="long-to-shorts"></a>[长视频剪成短片](CATALOG-video.md#long-to-shorts) · <a id="jianying-editor"></a>[剪映口播粗剪与字幕](CATALOG-video.md#jianying-editor) · <a id="space-video-script"></a>[书面稿改自然口播](CATALOG-video.md#space-video-script) · <a id="chinese-talking-head-rough-cut"></a>[中文口播多遍选优](CATALOG-video.md#chinese-talking-head-rough-cut) · <a id="audio-ducking"></a>[说话时自动压低配乐](CATALOG-video.md#audio-ducking) · <a id="remotion-captions"></a>[制作逐句字幕](CATALOG-video.md#remotion-captions) · <a id="caption-styling"></a>[字幕样式调试](CATALOG-video.md#caption-styling) · <a id="audio-mixing"></a>[多音轨混音](CATALOG-video.md#audio-mixing)
 
@@ -114,7 +114,7 @@
 
 <a id="ai-ecommerce-expert-seedance-2-5-ecommerce-video"></a>[即梦商品视频镜头表](CATALOG-video.md#ai-ecommerce-expert-seedance-2-5-ecommerce-video) · <a id="varg-video-edit-library"></a>[按效果找剪辑方法](CATALOG-video.md#varg-video-edit-library) · <a id="ai-ecommerce-expert-ugc-seeding-video"></a>[使用体验种草视频](CATALOG-video.md#ai-ecommerce-expert-ugc-seeding-video) · <a id="varg-video-editing"></a>[选用视频修改工具](CATALOG-video.md#varg-video-editing) · <a id="ai-ecommerce-expert-vertical-9-16-short-video"></a>[竖版商品短视频](CATALOG-video.md#ai-ecommerce-expert-vertical-9-16-short-video) · <a id="varg-video-prompting"></a>[视频生成提示结构](CATALOG-video.md#varg-video-prompting) · <a id="ai-ecommerce-expert-video-result-management"></a>[视频版本对照归档](CATALOG-video.md#ai-ecommerce-expert-video-result-management) · <a id="video-animate"></a>[静态素材动态化](CATALOG-video.md#video-animate)
 
-<a id="video-asset-sources"></a>[视频素材缺口补齐](CATALOG-video.md#video-asset-sources) · <a id="video-moodboard"></a>[成片情绪板](CATALOG-video.md#video-moodboard) · <a id="varg-video-script"></a>[视频制作脚本](CATALOG-video.md#varg-video-script) · <a id="video-sound"></a>[视频声音层次](CATALOG-video.md#video-sound)
+<a id="video-asset-sources"></a>[视频素材缺口补齐](CATALOG-video.md#video-asset-sources) · <a id="video-moodboard"></a>[成片情绪板](CATALOG-video.md#video-moodboard) · <a id="varg-video-script"></a>[视频制作脚本](CATALOG-video.md#varg-video-script) · <a id="video-sound"></a>[视频声音层次](CATALOG-video.md#video-sound) · <a id="orkas-composition-design-review"></a>[检查视频预览的文字与画面](CATALOG-video.md#orkas-composition-design-review)
 
 <a id="cat-commerce"></a>
 
