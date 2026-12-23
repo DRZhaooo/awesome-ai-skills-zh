@@ -351,5 +351,12 @@
     "patterns": [
       "NAME"
     ]
+  },
+  "Orkas-AI/Orkas-VideoStudio": {
+    "name": "Orkas-AI · OrkasVideoStudio",
+    "about": "用编程助手检查本地视频合成预览和草稿，记录画面问题与修改建议。",
+    "patterns": [
+      "packages/skills/NAME"
+    ]
   }
 }

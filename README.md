@@ -4,7 +4,7 @@
 
 按任务查找公开的 AI 技能。每条都配有中文用法、示例请求、使用条件和检查方法，第三方条目能直接找到作者的技能目录与固定版本。
 
-**1000 个第三方技能 · 46 个来源仓库 · 15 类任务 · 1 个原创练习技能**
+**1001 个第三方技能 · 47 个来源仓库 · 15 类任务 · 1 个原创练习技能**
 
 ## [日常实用 TOP 100](docs/TOP100.md)
 
@@ -58,7 +58,7 @@
 | 分类 | 条目数 | 示例（点分类看全部条目） |
 | --- | ---: | --- |
 | [自媒体](docs/CATALOG.md#cat-media) | 188 | [小红书体验笔记](docs/CATALOG-media.md#xiaohongshu-note-writer) · [抖音前三秒](docs/CATALOG-media.md#douyin-hook-generator) · [小红书图文卡片](docs/CATALOG-media.md#baoyu-xhs-images) |
-| [视频音频](docs/CATALOG.md#cat-video) | 212 | [长视频剪成短片](docs/CATALOG-video.md#long-to-shorts) · [剪映口播粗剪与字幕](docs/CATALOG-video.md#jianying-editor) · [书面稿改自然口播](docs/CATALOG-video.md#space-video-script) |
+| [视频音频](docs/CATALOG.md#cat-video) | 213 | [长视频剪成短片](docs/CATALOG-video.md#long-to-shorts) · [剪映口播粗剪与字幕](docs/CATALOG-video.md#jianying-editor) · [书面稿改自然口播](docs/CATALOG-video.md#space-video-script) |
 | [电商运营](docs/CATALOG.md#cat-commerce) | 206 | [退货原因挖掘](docs/CATALOG-commerce.md#returns-reason-miner-ecommerce) · [折扣活动值不值](docs/CATALOG-commerce.md#promo-discount-impact-review-ecommerce) · [直播带货流程表](docs/CATALOG-commerce.md#skill-livestream) |
 | [商品图片](docs/CATALOG.md#cat-product-images) | 56 | [淘宝详情长图](docs/CATALOG-product-images.md#taobao-detail-long-image) · [亚马逊A+图文模块](docs/CATALOG-product-images.md#amazon-a-plus) · [1688批发商品展示](docs/CATALOG-product-images.md#ai-ecommerce-expert-1688-ecommerce-content) |
 | [剧本分镜](docs/CATALOG.md#cat-screenplay) | 80 | [小说改短剧剧本](docs/CATALOG-screenplay.md#novel-to-shortdrama-script) · [连载章节续写](docs/CATALOG-screenplay.md#chapter-writing) · [短剧连戏设定表](docs/CATALOG-screenplay.md#short-drama-assets) |

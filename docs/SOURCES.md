@@ -1,6 +1,6 @@
 # 这些技能来自哪里？
 [回到首页](../README.md) · [按任务浏览](CATALOG.md) · [推荐或更正条目](../CONTRIBUTING.md)
-从 46 个公开仓库中选出 1000 个技能。按收录量排列，同一目录只计一次。数量表示本库选取的条目数，和 GitHub 星数、使用人数或实测排名无关。
+从 47 个公开仓库中选出 1001 个技能。按收录量排列，同一目录只计一次。数量表示本库选取的条目数，和 GitHub 星数、使用人数或实测排名无关。
 优先选择有原始说明、任务明确且结果可以检查的条目。目录中的中文简介和示例由本库编写，技能本体保留在上游。已核对说明与路径，未逐一安装运行。仓库归属和插件署名可能不同，详情中会分别列出。
 | 上游仓库 | 本库收录 | 常见任务 | 核对版本 |
 | --- | ---: | --- | --- |
@@ -48,6 +48,7 @@
 | [towardsyoung/video-agent-skills](https://github.com/towardsyoung/video-agent-skills) | [3 项](#repo-towardsyoung-video-agent-skills) | 把小说、剧本转成镜头表和短剧制作清单。 | [e789c3c9](https://github.com/towardsyoung/video-agent-skills/tree/e789c3c9bfb29c3a1b11206422afff394d3ae276) |
 | [zhangdah/Video-Editing-Skills](https://github.com/zhangdah/Video-Editing-Skills) | [3 项](#repo-zhangdah-video-editing-skills) | 录屏标注、人声处理和视频工作流。 | [dffb6887](https://github.com/zhangdah/Video-Editing-Skills/tree/dffb6887c053586b931e8e700815d7485d8b0796) |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | [2 项](#repo-supabase-agent-skills) | 数据库设计、查询效率和 Supabase 项目维护。 | [c9be0e93](https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7) |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | [1 项](#repo-orkas-ai-orkas-videostudio) | 用编程助手检查本地视频合成预览和草稿，记录画面问题与修改建议。 | [3bedf938](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/3bedf938fa23e3cbaa62791accc55853d61dbf7e) |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | [1 项](#repo-vercel-labs-skills) | 通过技能目录寻找能解决特定任务的工具。 | [97dc0683](https://github.com/vercel-labs/skills/tree/97dc068369c333513f644050f39315cb745d73d4) |
 | [yavainehe/video-cut-skills](https://github.com/yavainehe/video-cut-skills) | [1 项](#repo-yavainehe-video-cut-skills) | 中文口播中多次重录的选择和粗剪。 | [9ca98135](https://github.com/yavainehe/video-cut-skills/tree/9ca98135195c5a0617702cd2d087fd0e8332aba0) |
 
@@ -443,6 +444,13 @@
 ## supabase/agent-skills
 
 **开发测试**　[优化 PostgreSQL 查询](CATALOG-dev.md#supabase-postgres-best-practices) · [搭建 Supabase 数据功能](CATALOG-dev.md#supabase)
+
+
+<a id="repo-orkas-ai-orkas-videostudio"></a>
+
+## Orkas-AI/Orkas-VideoStudio
+
+**视频音频**　[检查视频预览的文字与画面](CATALOG-video.md#orkas-composition-design-review)
 
 
 <a id="repo-vercel-labs-skills"></a>
